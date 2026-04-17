@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Complete Pet Hair Solution · Control System for Pet Parents</title>
+    <meta name="description" content="Stop feeling overwhelmed by shedding. A complete pet hair solution system with the right tools, daily routine, and identity shift — for a cleaner home and calmer life.">
+    <style>
+        /* Modern, human-centered, mobile-first, premium editorial */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+            background: #fbfaf8;
+            color: #1e1e1e;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            padding: 0 0 2rem;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* hero / masthead */
+        .hero {
+            padding: 2.5rem 0 1.8rem;
+            border-bottom: 1px solid #e5ddd6;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #8b6f5c;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+            text-wrap: pretty;
+        }
+
+        .hero-emotion {
+            font-size: 1.3rem;
+            font-weight: 380;
+            color: #4a3f38;
+            margin-bottom: 1.2rem;
+            border-left: 4px solid #c7a78b;
+            padding-left: 1.2rem;
+        }
+
+        .hero-visual {
+            margin: 2rem 0 0.5rem;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 12px 28px -8px rgba(0,0,0,0.08);
+            background: #dad1c8;
+            aspect-ratio: 2/3;
+            width: 100%;
+            max-width: 380px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(1.02) contrast(1.05);
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: #1e3a2f;
+            color: white;
+            font-weight: 600;
+            font-size: 1.2rem;
+            padding: 1rem 2.2rem;
+            border-radius: 48px;
+            text-decoration: none;
+            box-shadow: 0 8px 18px rgba(28, 55, 40, 0.12);
+            transition: all 0.18s ease;
+            border: 1px solid #2b5a47;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        .cta-primary:hover {
+            background: #153e2b;
+            box-shadow: 0 10px 22px rgba(28, 55, 40, 0.18);
+            transform: scale(1.01);
+        }
+
+        /* hook / benefit section */
+        .benefit-block {
+            background: #f2efe9;
+            padding: 2rem 1.8rem;
+            border-radius: 32px;
+            margin: 2.2rem 0 1.8rem;
+        }
+
+        .benefit-text {
+            font-size: 1.4rem;
+            font-weight: 430;
+            color: #1e2e26;
+            margin-bottom: 0.8rem;
+        }
+
+        .sub-benefit {
+            color: #4f423a;
+            font-size: 1.05rem;
+        }
+
+        /* article typography */
+        h2 {
+            font-size: 1.9rem;
+            font-weight: 580;
+            letter-spacing: -0.01em;
+            margin: 2.2rem 0 1rem;
+            color: #1e2a23;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 540;
+            margin: 1.8rem 0 0.8rem;
+            color: #2c3a33;
+        }
+
+        p {
+            margin-bottom: 1.4rem;
+            font-size: 1.08rem;
+            color: #2a2a2a;
+            text-wrap: pretty;
+        }
+
+        .insight-box {
+            background: #ffffffec;
+            border: 1px solid #e2d9cf;
+            padding: 1.6rem 1.8rem;
+            border-radius: 28px;
+            margin: 1.8rem 0;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+        }
+
+        .checklist-grid {
+            display: grid;
+            gap: 0.8rem;
+            margin: 1.6rem 0 2rem;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            background: #faf8f5;
+            padding: 0.9rem 1.2rem;
+            border-radius: 60px;
+            border: 1px solid #e5dbd2;
+            font-size: 1.1rem;
+            font-weight: 480;
+        }
+
+        .check-item input[type="checkbox"] {
+            width: 1.6rem;
+            height: 1.6rem;
+            accent-color: #2b6e4c;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        /* product cards — premium, clean, trust */
+        .product-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin: 2.5rem 0 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 32px;
+            padding: 1.5rem 1.5rem 1.8rem;
+            box-shadow: 0 10px 25px -8px rgba(0,0,0,0.05);
+            border: 1px solid #ede5dd;
+            transition: transform 0.1s ease;
+        }
+
+        .product-img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            border-radius: 24px;
+            overflow: hidden;
+            margin-bottom: 1.2rem;
+            background: #e9e1d9;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-name {
+            font-size: 1.5rem;
+            font-weight: 620;
+            margin-bottom: 0.3rem;
+        }
+
+        .product-desc {
+            color: #4d443c;
+            margin-bottom: 1.3rem;
+            font-size: 1rem;
+        }
+
+        .product-why {
+            background: #f7f3ef;
+            padding: 0.9rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0 1.3rem;
+            font-size: 0.98rem;
+            border-left: 4px solid #9f846b;
+        }
+
+        .affiliate-btn {
+            display: inline-block;
+            background: #ffffff;
+            border: 1.5px solid #1e3a2f;
+            color: #1e3a2f;
+            font-weight: 600;
+            padding: 0.9rem 2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            font-size: 1.05rem;
+            transition: 0.15s;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .affiliate-btn:hover {
+            background: #1e3a2f;
+            color: white;
+        }
+
+        .final-cta {
+            background: #1e2e26;
+            color: white;
+            padding: 2.5rem 2rem;
+            border-radius: 40px;
+            text-align: center;
+            margin: 3rem 0 1.5rem;
+        }
+
+        .final-cta h3 {
+            color: #f0e5da;
+            margin-top: 0;
+            font-size: 2rem;
+            font-weight: 550;
+        }
+
+        .final-cta .cta-primary {
+            background: #f5efe8;
+            color: #1e2e26;
+            border: none;
+            margin-top: 1.4rem;
+        }
+
+        .footnote {
+            font-size: 0.85rem;
+            color: #7a7068;
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1.5px dashed #d9cfc4;
+            margin: 2.2rem 0;
+        }
+
+        /* micro-interactions */
+        .text-soft {
+            color: #5d534a;
+        }
+
+        /* mobile fine-tune */
+        @media (max-width: 480px) {
+            h1 { font-size: 2.1rem; }
+            .page { padding: 0 1.2rem; }
+            .benefit-text { font-size: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- HERO SECTION (with majestic dog visual & identity hook) -->
+    <div class="hero">
+        <div class="eyebrow">✨ the shift starts now</div>
+        <h1>You're Not a “Messy Pet Owner” Anymore. 🐾</h1>
+        <div class="hero-emotion">You’re someone who knows exactly how to control shedding.</div>
+        
+        <!-- IMAGE PROMPT realization: majestic dog, glowing coat, success story -->
+        <div class="hero-visual">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='600' viewBox='0 0 400 600'%3E%3Crect width='400' height='600' fill='%23b7a089'/%3E%3Ccircle cx='200' cy='220' r='130' fill='%23dac2a8'/%3E%3Ccircle cx='140' cy='160' r='24' fill='%233d2e1f'/%3E%3Ccircle cx='260' cy='160' r='24' fill='%233d2e1f'/%3E%3Cpath d='M170 280 Q200 320 230 280' stroke='%2344332b' stroke-width='8' fill='none' stroke-linecap='round' /%3E%3Cpath d='M90 300 Q200 520 310 300' stroke='%2385684b' stroke-width='42' fill='none' opacity='0.4' /%3E%3Ctext x='130' y='510' font-family='system-ui' font-size='24' fill='%23f3ede5' font-weight='500'%3Eempowered%3C/text%3E%3Ctext x='145' y='540' font-size='18' fill='%23e3cfb7'%3Eglossy coat%3C/text%3E%3C/svg%3E"
+                 alt="Majestic confident dog with glowing healthy coat, golden hour halo, regal posture — pet parent success story">
+        </div>
+        <p style="margin: 0.5rem 0 0.8rem; font-style: italic; color: #695e54;">This is the moment you stop being overwhelmed by pet hair.</p>
+        <a href="#protocol-start" class="cta-primary">Start My Protocol →</a>
+    </div>
+
+    <!-- HOOK / BENEFIT SECTION -->
+    <div class="benefit-block" id="protocol-start">
+        <div class="benefit-text">🐕 With the right tools and routine, you become the person who has it under control.</div>
+        <div class="sub-benefit">Here’s your complete pet hair solution — a system, not just another gadget.</div>
+    </div>
+
+    <!-- FULL ARTICLE SECTION (written professionally) -->
+    <article>
+        <!-- 1. Problem Identification Section -->
+        <h2>You’re tired of pet hair running your life — we get it.</h2>
+        <p>You vacuum, you lint-roll, you brush. Yet within hours, tumbleweeds of fur reappear on the floor. You hesitate before inviting friends over. You’ve even wondered, <em>“Am I just a messy pet owner?”</em> The truth is: <strong>you’re not messy. You simply haven’t had the right complete pet hair solution system.</strong> The frustration is real, but it’s not a character flaw — it’s a missing toolkit.</p>
+
+        <!-- 2. Why This Problem Happens -->
+        <h3>Why shedding feels endless (and what’s actually going on)</h3>
+        <p>Dogs and cats shed — it’s biology. But the feeling of “never being ahead” comes from using scattered tools that don’t work together. You brush the dog, but fur still clings to the sofa. You vacuum, yet your black pants are a fur magnet. The missing link? A layered <strong>pet hair control system</strong> that attacks fur at the source, on fabrics, and on hard floors simultaneously.</p>
+
+        <!-- 3. Emotional + Practical Impact -->
+        <div class="insight-box">
+            <p style="font-weight: 600; margin-bottom: 0.5rem;">🧡 Emotional weight, practical chaos</p>
+            <p style="margin-bottom: 0;">You feel embarrassed when guests see fur on the couch. You’re exhausted from constant cleaning. And worst — you spend more time managing hair than cuddling your best friend. The impact is real: lower confidence, less spontaneity, and less joy. But with a proven <strong>ultimate pet hair guide</strong> and system, that weight lifts.</p>
+        </div>
+
+        <!-- 4. Solutions / Tips Section -->
+        <h2>The identity shift: from “dealing” to “controlling”</h2>
+        <p>This is about more than cleaning. It’s about <strong>pet owner transformation</strong>. When you have the right protocol, 10 minutes a day keeps your home guest-ready. You’re no longer reactive — you’re proactive. And that changes how you feel in your own space.</p>
+        
+        <h3>The complete system recap (your new daily flow)</h3>
+        <p>Thousands of pet parents have adopted this 5‑step layering method. Each tool solves a specific part of the shedding puzzle. Together they form a <strong>complete pet hair solution</strong> that actually works.</p>
+
+        <!-- 5. Product Recommendation Section (integrated with descriptions, trust-based) -->
+        <!-- We'll show two recommended kits, but also introduce the 5-tool ecosystem -->
+    </article>
+
+    <!-- PRODUCT RECOMMENDATION SECTION (premium cards) -->
+    <h2 style="margin-top: 2.5rem;">🛠️ Your pet hair control starter kits</h2>
+    <p>We’ve curated two all-in-one options. Both include the essential deshedding + roller + broom + glove combo. No guesswork — just the right tools to feel in control.</p>
+
+    <div class="product-grid">
+        <!-- PRODUCT 1: Uproot Clean Fur-Nado Survival Kit -->
+        <div class="product-card">
+            <div class="product-img">
+                <img src="https://i.imgur.com/8Bor3KO.jpeg" alt="Uproot Clean Fur-Nado Survival Kit — complete pet hair solution tools" loading="lazy">
+            </div>
+            <div class="product-name">Uproot Clean Fur-Nado Survival Kit</div>
+            <div class="product-desc">Deshedding brush · reusable furniture roller · rubber broom · mini lint roller · grooming glove</div>
+            <div class="product-why">
+                <strong>Why pet parents love it:</strong> It’s the “everything in one box” system. The Fur-Nado kit removes hair from your dog’s undercoat AND from upholstery without refills. You’ll notice less fur floating within 48 hours.
+            </div>
+            <a href="https://amzn.to/4ceQHaP" class="affiliate-btn" target="_blank" rel="nofollow noopener">View on Amazon →</a>
+            <p style="font-size:0.85rem; margin-top:1rem; color:#6b5f55;">⭐ 4.6 · “guest-ready home in 10 min”</p>
+        </div>
+
+        <!-- PRODUCT 2: Docrok Pet Grooming Combo -->
+        <div class="product-card">
+            <div class="product-img">
+                <img src="https://i.imgur.com/TzK4QCC.jpeg" alt="Docrok Pet Grooming Combo with deshedding tools and glove" loading="lazy">
+            </div>
+            <div class="product-name">Docrok Pet Grooming Combo</div>
+            <div class="product-desc">Professional deshedder · self-cleaning slicker · 5-finger grooming glove · storage case</div>
+            <div class="product-why">
+                <strong>Why it’s a game-changer:</strong> Perfect for double-coated breeds. The glove strengthens bonding while collecting loose fur. This combo reduces shedding up to 90% when used 2-3 times per week.
+            </div>
+            <a href="https://amzn.to/484OKve" class="affiliate-btn" target="_blank" rel="nofollow noopener">Check price & details →</a>
+            <p style="font-size:0.85rem; margin-top:1rem; color:#6b5f55;">🐕 ideal for heavy shedders</p>
+        </div>
+    </div>
+
+    <!-- The five core tools recap (educational) -->
+    <div style="background: #f6f2ed; border-radius: 28px; padding: 1.8rem; margin: 1.8rem 0;">
+        <h3 style="margin-top: 0;">🔁 The 5‑tool pet hair control system</h3>
+        <ul style="list-style-type: none; padding-left: 0;">
+            <li style="padding: 0.6rem 0; border-bottom: 1px solid #ddd2c7;">✅ <strong>Deshedding brush</strong> (Maxpower/SleekEZ style) – removes loose undercoat at the source.</li>
+            <li style="padding: 0.6rem 0; border-bottom: 1px solid #ddd2c7;">✅ <strong>Reusable roller</strong> (ChomChom/Analan) – lifts fur from sofas & beds without sticky tape.</li>
+            <li style="padding: 0.6rem 0; border-bottom: 1px solid #ddd2c7;">✅ <strong>Rubber broom</strong> (FURemover) – grabs hair from carpets & hard floors like magic.</li>
+            <li style="padding: 0.6rem 0; border-bottom: 1px solid #ddd2c7;">✅ <strong>Lint roller</strong> (Swihauk/Scotch-Brite) – for quick clothing touch-ups.</li>
+            <li style="padding: 0.6rem 0;">✅ <strong>Grooming glove</strong> (DELOMO) – daily bonding + maintenance while petting.</li>
+        </ul>
+    </div>
+
+    <!-- 6. "How to Choose the Right Product" Section -->
+    <h3>How to choose the right kit for your home</h3>
+    <p>If you have multiple pets or heavy-shedding breeds (Husky, Golden, German Shepherd), the <strong>Docrok Combo</strong> gives you professional-grade deshedding. If you want an all-surface, furniture-to-floor solution in one box, the <strong>Uproot Survival Kit</strong> is perfect. Both are complete systems — not single tools. That’s the secret.</p>
+
+    <!-- 7. Common Mistakes Section -->
+    <h3>Common mistakes that keep you stuck in the fur cycle</h3>
+    <p>❌ Using only a vacuum and hoping for the best.<br>
+    ❌ Brushing the dog outside but never tackling upholstery.<br>
+    ❌ Skipping the rubber broom — it’s a game-changer for embedded hair.<br>
+    ❌ Not having a 5-minute daily reset routine.</p>
+    <p>With the right <strong>pet hair control system</strong>, you avoid all of these.</p>
+
+    <!-- 8. Quick Daily Action / Checklist Section -->
+    <h2>📋 Your 10‑minute daily protocol</h2>
+    <p>This is the routine that transforms how you live with pets. Tick each box — it’s oddly satisfying.</p>
+    
+    <div class="checklist-grid" id="dailyChecklist">
+        <label class="check-item">
+            <input type="checkbox" class="checklist-check"> 1. Glove & brush session (3 min)
+        </label>
+        <label class="check-item">
+            <input type="checkbox" class="checklist-check"> 2. Roll furniture with reusable roller (2 min)
+        </label>
+        <label class="check-item">
+            <input type="checkbox" class="checklist-check"> 3. Rubber broom sweep high-traffic zones (2 min)
+        </label>
+        <label class="check-item">
+            <input type="checkbox" class="checklist-check"> 4. Lint roller on clothes / entryway (1 min)
+        </label>
+        <label class="check-item">
+            <input type="checkbox" class="checklist-check"> 5. Quick treat & praise — you’re done 🐾
+        </label>
+    </div>
+    <p style="font-size: 1rem;">Day 1: spend 20 minutes. After that? 5–10 minutes daily keeps the “fur-nado” away.</p>
+
+    <!-- 9. Conclusion / Encouragement Section -->
+    <h2>The result? A home you’re proud of. A dog with a healthier coat.</h2>
+    <p>You’ll stop apologizing for fur. You’ll feel relaxed when the doorbell rings. And you’ll spend more time enjoying your companion instead of cleaning up after them. This is the <strong>pet owner transformation</strong> that thousands have already made — and you’re next.</p>
+    
+    <div style="font-size:1.2rem; background: #ede7e0; padding: 1.8rem; border-radius: 30px; text-align: center; margin: 2rem 0;">
+        “I finally feel like I’m in control, not the fur.” — Sarah, lab mom
+    </div>
+
+    <!-- FINAL CTA / ENCOURAGEMENT BLOCK -->
+    <div class="final-cta">
+        <h3>You've got this. 🧡</h3>
+        <p style="color: #dbd2c7; margin-bottom: 1.5rem; font-size: 1.1rem;">Order your complete starter kit, follow the protocol, and reclaim your space.</p>
+        <a href="https://amzn.to/4ceQHaP" class="cta-primary" target="_blank" rel="nofollow noopener" style="background:#f1eae2;">Get the Fur-Nado Kit →</a>
+        <p style="margin-top: 1.6rem; font-size: 0.9rem; opacity: 0.85;">or explore <a href="https://amzn.to/484OKve" style="color: #e2cfbc; text-decoration: underline;" target="_blank" rel="nofollow noopener">Docrok Grooming Combo</a></p>
+    </div>
+
+    <!-- subtle affiliate disclosure & footer -->
+    <hr>
+    <p class="footnote">As an Amazon Associate we may earn from qualifying purchases. This supports our mission to help pet parents. All recommendations are carefully selected for real results. 🐕 <br>© The Complete Pet Hair Solution — identity shift starts here.</p>
+
+</div> <!-- page -->
+
+<!-- tiny js for checklist interaction (optional, but adds delight) -->
+<script>
+    (function(){
+        // subtle interactive: save checked state locally, just to feel personalized
+        const checkboxes = document.querySelectorAll('.checklist-check');
+        const storageKey = 'petHairChecklist';
+        
+        function loadChecklist() {
+            try {
+                const saved = localStorage.getItem(storageKey);
+                if (saved) {
+                    const states = JSON.parse(saved);
+                    checkboxes.forEach((cb, idx) => {
+                        if (states[idx]) cb.checked = true;
+                    });
+                }
+            } catch(e) {}
+        }
+        
+        function saveChecklist() {
+            const states = [];
+            checkboxes.forEach(cb => states.push(cb.checked));
+            localStorage.setItem(storageKey, JSON.stringify(states));
+        }
+        
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', saveChecklist);
+        });
+        
+        loadChecklist();
+        
+        // optional daily reset feel? not needed, but micro-commitment.
+        // Also CTA smooth anchor
+        document.querySelector('a[href="#protocol-start"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('protocol-start').scrollIntoView({ behavior: 'smooth' });
+        });
+    })();
+</script>
+
+</body>
+</html>
